@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Lottery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">  <div class="max-w-2xl mx-auto p-6">
+    <div class="bg-white rounded-2xl shadow-lg p-6 text-center">
+      <h1 class="text-2xl font-bold mb-4">🏍️ Win a 400,000৳ Bike!</h1>
+      <p class="mb-4">Join our lottery for only 100৳ and get a chance to win a brand new bike.</p><div class="bg-gray-50 p-4 rounded-xl mb-4">
+    <p><strong>Total Slots:</strong> 5000</p>
+    <p><strong>Entry Fee:</strong> 100৳</p>
+    <p><strong>Winner:</strong> 1 Person</p>
+  </div>
+
+  <form id="lotteryForm" class="space-y-3">
+    <input type="text" placeholder="Your Name" required class="w-full p-2 border rounded">
+    <input type="tel" placeholder="Phone Number" required class="w-full p-2 border rounded">
+    <input type="text" placeholder="bKash/Nagad Transaction ID" required class="w-full p-2 border rounded">
+    
+    <button type="submit" class="w-full bg-blue-600 text-white p-2 rounded-xl hover:bg-blue-700">
+      Submit Registration
+    </button>
+  </form>
+
+  <p id="message" class="mt-4 text-green-600 hidden">✅ Registration Submitted!</p>
+</div>
+
+<div class="mt-6 bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-semibold mb-2">Payment Info</h2>
+  <p>bKash: 01XXXXXXXXX</p>
+  <p>Nagad: 01XXXXXXXXX</p>
+</div>
+
+<div class="mt-6 bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-semibold mb-2">Rules</h2>
+  <ul class="text-sm text-gray-600 list-disc pl-4">
+    <li>Each user must pay 100৳ to participate.</li>
+    <li>Each payment gets a unique lottery ID.</li>
+    <li>Winner will be selected via live draw.</li>
+    <li>No refund after registration.</li>
+  </ul>
+</div>
+
+  </div>  <script>
+    document.getElementById("lotteryForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("message").classList.remove("hidden");
+    });
+  </script></body>
+</html>
